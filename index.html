@@ -1,0 +1,488 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lacak Sampah - SMK Wikrama Bogor</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f1f8f3;
+            color: #263b2d;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #176b3a;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 32px;
+        }
+
+        nav {
+            background-color: #218c50;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+            font-weight: bold;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        section {
+            background-color: white;
+            margin: 25px 0;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+        }
+
+        h2 {
+            color: #176b3a;
+            margin-bottom: 15px;
+        }
+
+        h3 {
+            color: #218c50;
+            margin-bottom: 10px;
+        }
+
+        .hero {
+            background-color: #d9f2df;
+            text-align: center;
+            padding: 35px 20px;
+            border-radius: 12px;
+            margin-top: 25px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .card {
+            background-color: #e8f5eb;
+            padding: 18px;
+            border-radius: 10px;
+            border-left: 5px solid #218c50;
+        }
+
+        .card h3 {
+            margin-bottom: 8px;
+        }
+
+        .angka {
+            font-size: 25px;
+            font-weight: bold;
+            color: #176b3a;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        th, td {
+            border: 1px solid #b8d8c1;
+            padding: 12px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #218c50;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f0f8f2;
+        }
+
+        .mapel {
+            background-color: #e8f5eb;
+            padding: 18px;
+            margin: 12px 0;
+            border-radius: 10px;
+            border-left: 5px solid #218c50;
+        }
+
+        .chart {
+            margin-top: 20px;
+        }
+
+        .chart-item {
+            margin-bottom: 18px;
+        }
+
+        .chart-label {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        .bar-background {
+            background-color: #dce9df;
+            height: 25px;
+            border-radius: 20px;
+            overflow: hidden;
+        }
+
+        .bar {
+            height: 25px;
+            background-color: #218c50;
+            border-radius: 20px;
+        }
+
+        .solusi {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+        }
+
+        .solusi div {
+            background-color: #e8f5eb;
+            padding: 18px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        footer {
+            background-color: #176b3a;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 25px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 5px;
+            }
+
+            section {
+                padding: 18px;
+                overflow-x: auto;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>LACAK SAMPAH</h1>
+        <p>Website Pemantauan dan Pengelolaan Sampah</p>
+        <p>SMK Wikrama Bogor</p>
+    </header>
+
+    <nav>
+        <a href="#beranda">Beranda</a>
+        <a href="#informasi">Informasi</a>
+        <a href="#kolaborasi">Kolaborasi</a>
+        <a href="#data">Data Sampah</a>
+        <a href="#grafik">Grafik</a>
+        <a href="#solusi">Solusi</a>
+    </nav>
+
+    <div class="container">
+
+        <div class="hero" id="beranda">
+            <h2>Peduli Sampah, Selamatkan Lingkungan!</h2>
+            <p>
+                Lacak Sampah merupakan website untuk memantau,
+                mengetahui, dan meningkatkan kesadaran dalam
+                pengelolaan sampah di lingkungan sekolah.
+            </p>
+        </div>
+
+        <section id="informasi">
+            <h2>Jenis-Jenis Sampah</h2>
+
+            <div class="cards">
+                <div class="card">
+                    <h3>Sampah Organik</h3>
+                    <p>Sampah yang mudah terurai secara alami.</p>
+                    <p>Contoh: sisa makanan dan daun.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Sampah Anorganik</h3>
+                    <p>Sampah yang sulit terurai secara alami.</p>
+                    <p>Contoh: plastik, botol, dan kaleng.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Sampah Residu</h3>
+                    <p>Sampah yang sulit didaur ulang.</p>
+                    <p>Contoh: tisu kotor dan kemasan tertentu.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Sampah Sisa Makanan</h3>
+                    <p>Sampah yang berasal dari makanan yang tidak habis.</p>
+                    <p>Contoh: nasi dan sisa lauk.</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Dampak Sampah</h2>
+
+            <div class="cards">
+                <div class="card">
+                    <h3>Pencemaran Lingkungan</h3>
+                    <p>Sampah dapat mencemari tanah, air, dan udara.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Gangguan Kesehatan</h3>
+                    <p>Sampah yang menumpuk dapat menjadi tempat berkembangnya penyakit.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Banjir</h3>
+                    <p>Sampah yang menyumbat saluran air dapat menyebabkan banjir.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="kolaborasi">
+            <h2>Kolaborasi Mata Pelajaran</h2>
+
+            <p>
+                Pengamatan sampah ini menggabungkan beberapa mata
+                pelajaran untuk memahami permasalahan sampah
+                dari berbagai sudut pandang.
+            </p>
+
+            <div class="mapel">
+                <h3>1. PKN</h3>
+                <p>
+                    Mengajarkan tanggung jawab dan kepedulian
+                    warga sekolah dalam menjaga kebersihan lingkungan.
+                </p>
+            </div>
+
+            <div class="mapel">
+                <h3>2. PIPAS</h3>
+                <p>
+                    Mempelajari dampak sampah terhadap lingkungan,
+                    ekosistem, dan kesehatan manusia.
+                </p>
+            </div>
+
+            <div class="mapel">
+                <h3>3. Matematika</h3>
+                <p>
+                    Mengolah data hasil pengamatan sampah melalui
+                    perhitungan jumlah, rata-rata, dan persentase.
+                </p>
+            </div>
+
+            <div class="mapel">
+                <h3>4. PAIBP</h3>
+                <p>
+                    Mengajarkan bahwa menjaga kebersihan merupakan
+                    bagian dari perilaku baik dan tanggung jawab
+                    terhadap lingkungan.
+                </p>
+            </div>
+        </section>
+
+        <section id="data">
+            <h2>Ringkasan Data Sampah</h2>
+
+            <div class="cards">
+                <div class="card">
+                    <h3>Total Sampah</h3>
+                    <p class="angka">727,24 kg</p>
+                </div>
+
+                <div class="card">
+                    <h3>Jumlah Pengamatan</h3>
+                    <p class="angka">30</p>
+                </div>
+
+                <div class="card">
+                    <h3>Jenis Terbanyak</h3>
+                    <p class="angka">Residu</p>
+                </div>
+
+                <div class="card">
+                    <h3>Persentase Residu</h3>
+                    <p class="angka">40,70%</p>
+                </div>
+            </div>
+
+            <h3 style="margin-top: 25px;">Rekapitulasi Data Mingguan</h3>
+
+            <table>
+                <tr>
+                    <th>Minggu</th>
+                    <th>Total Sampah (kg)</th>
+                    <th>Rata-rata (kg)</th>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>163</td>
+                    <td>40,75</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>79,2</td>
+                    <td>19,80</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>110,74</td>
+                    <td>27,685</td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td>85,8</td>
+                    <td>21,45</td>
+                </tr>
+                <tr>
+                    <td>7</td>
+                    <td>98,4</td>
+                    <td>24,60</td>
+                </tr>
+                <tr>
+                    <td>8</td>
+                    <td>93,6</td>
+                    <td>18,72</td>
+                </tr>
+                <tr>
+                    <td>9</td>
+                    <td>96,7</td>
+                    <td>19,34</td>
+                </tr>
+            </table>
+
+            <h3 style="margin-top: 25px;">Statistik Berdasarkan Jenis Sampah</h3>
+
+            <table>
+                <tr>
+                    <th>Jenis Sampah</th>
+                    <th>Jumlah (kg)</th>
+                </tr>
+                <tr>
+                    <td>Plastik</td>
+                    <td>39</td>
+                </tr>
+                <tr>
+                    <td>Organik</td>
+                    <td>219,24</td>
+                </tr>
+                <tr>
+                    <td>Daun</td>
+                    <td>72,7</td>
+                </tr>
+                <tr>
+                    <td>Kertas</td>
+                    <td>100,3</td>
+                </tr>
+                <tr>
+                    <td>Residu</td>
+                    <td>296</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- GRAFIK TETAP DIPERTAHANKAN -->
+
+        <section id="grafik">
+            <h2>Grafik Jumlah Sampah</h2>
+            <p>Grafik berikut menunjukkan jumlah sampah berdasarkan jenisnya.</p>
+
+            <div class="chart" id="isiGrafik"></div>
+        </section>
+
+        <section id="solusi">
+            <h2>Solusi Mengurangi Sampah</h2>
+
+            <div class="solusi">
+                <div>
+                    <h3>Reduce</h3>
+                    <p>Mengurangi penggunaan barang yang menghasilkan sampah.</p>
+                </div>
+
+                <div>
+                    <h3>Reuse</h3>
+                    <p>Menggunakan kembali barang yang masih layak digunakan.</p>
+                </div>
+
+                <div>
+                    <h3>Recycle</h3>
+                    <p>Mendaur ulang sampah menjadi barang yang bermanfaat.</p>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>LACAK SAMPAH - SMK Wikrama Bogor</p>
+        <p>Jaga Kebersihan, Mulai dari Diri Sendiri!</p>
+    </footer>
+
+    <script>
+        let rekap = [
+            { jenis: "Plastik", jumlah: 39 },
+            { jenis: "Organik", jumlah: 219.24 },
+            { jenis: "Daun", jumlah: 72.7 },
+            { jenis: "Kertas", jumlah: 100.3 },
+            { jenis: "Residu", jumlah: 296 }
+        ];
+
+        let grafik = document.getElementById("isiGrafik");
+
+        rekap.forEach(function(data) {
+            let persen = (data.jumlah / 296) * 100;
+
+            grafik.innerHTML += `
+                <div class="chart-item">
+                    <div class="chart-label">
+                        <span>${data.jenis}</span>
+                        <span>${data.jumlah.toLocaleString("id-ID")} kg</span>
+                    </div>
+
+                    <div class="bar-background">
+                        <div class="bar" style="width: ${persen}%"></div>
+                    </div>
+                </div>
+            `;
+        });
+    </script>
+
+</body>
+</html>
